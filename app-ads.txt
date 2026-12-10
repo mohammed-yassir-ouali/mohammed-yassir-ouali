@@ -2842,7 +2842,6 @@ video.unrulymedia.com, 649652654350370180, RESELLER
 appnexus.com, 12223, RESELLER, f5ab79cb980f11d1
 video.unrulymedia.com, 201313863, RESELLER
 pwr-games.com, 843081, RESELLER
-anzu.io, 6a82f0f55cbd5fbb8208563a, RESELLER
 pubmatic.com, 160107, RESELLER, 5d62403b186f2ace
 smartadserver.com, 5759, RESELLER, 060d053dcf45cbf3
 yieldenza.com, JKHGrlkjds5, RESELLER
