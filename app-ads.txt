@@ -2345,3 +2345,4 @@ pubmatic.com, 163754, RESELLER, 5d62403b186f2ace
 smartadserver.com, 4721-OB, RESELLER, 060d053dcf45cbf3
 mobupps.com, c74d97b01eae257e44aa9d5bade97baf5001, RESELLER
 
+anzu.io, 6b18039ef63666f1f0a318ea, DIRECT
